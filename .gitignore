@@ -1,0 +1,11 @@
+.env
+.DS_Store
+.venv312/
+.venv/
+.venv314/
+.vendor/
+data/
+__pycache__/
+.pytest_cache/
+*.pyc
+pdf_kg_workbench.egg-info/
